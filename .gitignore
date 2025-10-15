@@ -1,0 +1,7 @@
+# Python cache
+**/__pycache__
+
+# Images and videos
+**/*.png
+**/*.jpg
+**/*.mp4
